@@ -1,0 +1,21 @@
+# Publishes a tag on CPAN and GitHub, see https://github.com/kfly8/cpan-workflows
+name: release
+on:
+  workflow_dispatch: # by tagpr.yml, on the tag
+permissions: {}
+concurrency:
+  group: release-${{ github.ref }}
+jobs:
+  test:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/test.yml
+  release:
+    needs: test
+    permissions:
+      attestations: write
+      contents: write
+      id-token: write
+    uses: kfly8/cpan-workflows/.github/workflows/release.yml@3b24371bc4be629cc57968ecd1f0626b116e582f # v1.2.0
+    secrets:
+      PAUSE_TOKEN: ${{ secrets.PAUSE_TOKEN }}

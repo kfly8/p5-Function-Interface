@@ -1,6 +1,7 @@
 requires 'perl', '5.024000';
 requires 'Function::Parameters', '2.000003';
-requires 'Function::Return', '0.07';
+requires 'Function::Return', 'v0.151.0';
+requires 'Sub::Meta', 'v0.151.0';
 requires 'PPR';
 requires 'Keyword::Simple', '0.04';
 requires 'B::Hooks::EndOfScope';

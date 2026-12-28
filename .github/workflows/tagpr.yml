@@ -1,0 +1,19 @@
+# Keeps a pull request open with the next release, see https://github.com/kfly8/cpan-workflows
+name: tagpr
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # after having changed the labels of the pull request
+permissions: {}
+# One after the other, and all of them: only the run of its merge commit creates the tag
+concurrency:
+  group: tagpr
+  queue: max
+jobs:
+  tagpr:
+    permissions:
+      actions: write
+      contents: write
+      issues: read
+      pull-requests: write
+    uses: kfly8/cpan-workflows/.github/workflows/tagpr.yml@3b24371bc4be629cc57968ecd1f0626b116e582f # v1.2.0

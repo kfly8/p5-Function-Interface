@@ -1,0 +1,10 @@
+# To release: https://github.com/kfly8/cpan-workflows#release-a-module
+[tagpr]
+    releaseBranch = main
+    # Minilla updates the version, Changes and META.json
+    command = minil prepare "$TAGPR_NEXT_VERSION"
+    changelog = false
+    versionFile = lib/Function/Interface.pm
+    vPrefix = true
+    # Left to release.yml, as nothing can be added to a release once published
+    release = false

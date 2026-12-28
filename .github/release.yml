@@ -1,0 +1,5 @@
+# What the notes of the releases on GitHub list
+changelog:
+  exclude:
+    labels:
+      - tagpr

@@ -3,7 +3,7 @@ package Function::Interface::Impl;
 use v5.24.0;
 use warnings;
 
-our $VERSION = "v0.60.0";
+our $VERSION = "v0.61.0";
 
 use Class::Load qw(try_load_class is_class_loaded);
 use Scalar::Util qw(blessed);

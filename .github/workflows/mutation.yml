@@ -1,6 +1,7 @@
 name: mutation
 on:
   pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
     paths: ["lib/**.pm"]
 permissions:
   contents: read
@@ -9,4 +10,4 @@ concurrency:
   cancel-in-progress: true
 jobs:
   mutation:
-    uses: kfly8/cpan-workflows/.github/workflows/mutation.yml@e4a1477fb46af70c22c597e2e765ab18f26adb98 # v1.3.0
+    uses: kfly8/cpan-workflows/.github/workflows/mutation.yml@3d9f5a7f47f89a21738f8667db4b0bd98446664d # v1.4.0

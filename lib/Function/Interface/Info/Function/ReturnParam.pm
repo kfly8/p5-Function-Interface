@@ -3,7 +3,7 @@ package Function::Interface::Info::Function::ReturnParam;
 use v5.24.0;
 use warnings;
 
-our $VERSION = "v0.60.0";
+our $VERSION = "v0.61.0";
 
 sub new {
     my ($class, %args) = @_;
